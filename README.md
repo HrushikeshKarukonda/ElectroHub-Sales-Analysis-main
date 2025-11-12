@@ -91,9 +91,9 @@ Forecast future sales using Power BI AI features.
 Create role-based dashboards for different stakeholders.
 
 ## 👨‍💻 Author
-**Jadhav Akshay Kumar**  
-🎓 B.Tech – Electronics & Communication Engineering, IIT (ISM) Dhanbad  
+**Karukonda Hrushikesh**  
+🎓 B.Tech – Computer Science and Engineering , IIT (ISM) Dhanbad  
 🌐 Connect with me:  
-🔗 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/jadhav-akshay-kumar-835b22289/)  
-💻 [![GitHub](https://img.shields.io/badge/GitHub-black?style=flat&logo=github)](https://github.com/Akshayjadhav04)
+🔗 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/hrushikesh-karukonda-52a2a4270/)  
+💻 [![GitHub](https://img.shields.io/badge/GitHub-black?style=flat&logo=github)](https://github.com/HrushikeshKarukonda)
 
